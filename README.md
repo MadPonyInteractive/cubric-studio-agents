@@ -11,8 +11,8 @@ that address in the plugin's **Cubric Studio address** setting (Claude Code), or
 
 ## Install
 
-**The easy way**: in Cubric Studio, open **Settings > Connect an agent** and press **Connect**
-next to your agent. The app runs the steps below for you. The manual steps work on Windows,
+**The easy way**: in Cubric Studio, open **Remote > Connect an agent** (in 2.2.13 and older:
+**Settings > Connect an agent**) and press **Connect** next to your agent. The app runs the steps below for you. The manual steps work on Windows,
 macOS and Linux.
 
 **Claude Code**
