@@ -8,13 +8,13 @@
     "source": "github"
   },
   "websiteUrl": "https://cubric.studio",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/MadPonyInteractive/cubric-studio-agents/releases/download/mcpb-v0.4.0/cubric-studio.mcpb",
-      "version": "0.4.0",
-      "fileSha256": "70aaa5a1fe52742d6c8064ea10889709f4f7843ae034ef7cfeb94ba19bc58605",
+      "identifier": "https://github.com/MadPonyInteractive/cubric-studio-agents/releases/download/mcpb-v0.5.0/cubric-studio.mcpb",
+      "version": "0.5.0",
+      "fileSha256": "7e770f879f4d5715270a1835f807a513f00c3e88e7e60ad1cef515da643fa10a",
       "transport": {
         "type": "stdio"
       }
